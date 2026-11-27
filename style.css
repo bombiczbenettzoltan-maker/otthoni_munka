@@ -8,6 +8,10 @@ body {
     margin: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* HEADER */
 
 header {
@@ -64,8 +68,16 @@ nav a:hover {
 }
 
 .card img {
-    width: 450px;
-    height: 400px;
+    width: 500px;
+    height: 450px;
+}
+
+.card h3 {
+    font-size: 22px;
+}
+
+.card p {
+    color: #cccccc;
 }
 
 .card a {
@@ -153,6 +165,57 @@ h3 {
 .note {
     color: #aaaaaa;
     font-size: 13px;
+}
+
+/* MUSICAL STYLE SECTION */
+
+.style-box {
+    background-color: #171414;
+    border-left: 3px solid darkred;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.style-box h3 {
+    margin-top: 0;
+}
+
+.style-box p {
+    color: #cccccc;
+}
+
+/* DISCOGRAPHY SECTION */
+
+.music-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.music-item {
+    background-color: #171414;
+    border: 1px solid #482323;
+    border-left: 3px solid darkred;
+    padding: 15px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.music-item h3 {
+    font-size: 20px;
+}
+
+.music-item p {
+    color: #cccccc;
+}
+
+.music-item a {
+    color: #ff7777;
+}
+
+.music-item a:hover {
+    color: white;
 }
 
 
